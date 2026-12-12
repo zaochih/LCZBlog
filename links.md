@@ -23,7 +23,7 @@
 
 <card name="Eltrac" icon="https://www.guhub.cn/_app/immutable/assets/logo.44a8c047.png" description="每个人都是一座孤岛。" link="https://www.guhub.cn/" />
 
-<card name="Fgaoxing" icon="https://npm.elemecdn.com/ytblogimg/svg/svg_logo.svg" description="一个少年的博客" link="https://www.yt-blog.top/" />
+<card name="Fgaoxing" icon="https://npm.elemecdn.com/ytblogimg/svg/svg_logo.svg" description="一个少年的博客" link="https://blog.fgx0.cn/" />
 
 正在添加中……
 
